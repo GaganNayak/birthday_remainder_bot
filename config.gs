@@ -1,0 +1,7 @@
+const CONFIG = {
+  SPREADSHEET_ID: "YOUR_SPREADSHEET_ID",
+  NOTIFY_EMAIL: "YOUR_EMAIL",
+  TIMEZONE: "Asia/Kolkata", //YOUR TIMEZONE
+
+  CALENDAR_ID: "primary",
+};
